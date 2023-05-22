@@ -39,6 +39,7 @@ SUCCESS { "code" : 200, "message" : "Success" , "data" :
 {
 "seq" : 1,
 "name" : "상담사_이름1",
+"profile" : "사진 정보",
 "sex" : "남",
 "email" : "abcdef@knu.ac.kr",
 "license" : "심리상담자격증",
