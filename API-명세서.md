@@ -74,7 +74,28 @@ SUCCESS { "code" : 200, "message" : "Success"}
 ``` JSON
 FAIL { "code" : 500, "message" : "Fail" }
 ```
-#  예약 승인
+## 상담사 리뷰 작성
+``` kotlin
+POST /counselor/{counselor_seq}/review
+```
+* Request
+```
+{
+"seq" : 1,
+"name" : "상담사_이름1",
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"content" : "내용"
+}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success"}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+# 상담사
 ## 예약 조회
 ``` kotlin
 GET /reservation/{counselor_seq}
