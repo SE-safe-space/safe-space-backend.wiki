@@ -63,12 +63,70 @@ POST /counselor/{counselor_seq}
 "seq" : 1,
 "name" : "상담사_이름1",
 "memberID" : "회원ID",
+"memberName" : "회원 이름",
 "CheckList" : "내용"
 }
 ```
 * Response
 ```JSON
-SUCCESS { "code" : 200, "message" : "Success" , "data" : }
+SUCCESS { "code" : 200, "message" : "Success"}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+#  예약 승인
+## 예약 조회
+``` kotlin
+GET /reservation/{counselor_seq}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+[
+{
+"seq" : 1,
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"profile" : "사진 정보",
+"sex" : "남",
+"CheckList" : "내용"
+"reg_date" : "2018-01-01"
+},
+{
+"seq" : 2,
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"profile" : "사진 정보",
+"sex" : "남",
+"CheckList" : "내용"
+"reg_date" : "2018-01-01"
+}
+]
+}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 예약 승인
+``` kotlin
+POST /reservation/{counselor_seq}/{reservation_seq}
+```
+* Reqeust
+```
+{
+"seq" : 1,
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"profile" : "사진 정보",
+"sex" : "남",
+"CheckList" : "내용"
+"reg_date" : "2018-01-01"
+}
+}
+```
+* Response
+``` JSON
+SUCCESS { "code" : 200, "message" : "Success"}
 ```
 ``` JSON
 FAIL { "code" : 500, "message" : "Fail" }
