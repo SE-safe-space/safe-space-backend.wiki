@@ -317,3 +317,40 @@ SUCCESS { "code" : 200, "message" : "Success" }
 ```JSON
 FAIL { "code" : 500, "message" : "Fail" }
 ```
+
+# 챌린지
+## 챌린지 리스트
+```JSON
+GET /challenge
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+[
+{
+"seq" : "1",
+"name" : "챌린지1",
+"content" : "세부내용",
+},
+{
+"seq" : "2",
+"name" : "챌린지2",
+"content" : "세부내용",
+}
+]
+}
+```
+```JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 챌린지 신청
+``` kotlin
+POST /challenge/{challenge_seq}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success"}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
