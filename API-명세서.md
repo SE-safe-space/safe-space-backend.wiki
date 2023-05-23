@@ -347,6 +347,15 @@ FAIL { "code" : 500, "message" : "Fail" }
 ``` kotlin
 POST /challenge/{challenge_seq}
 ```
+* Request
+```
+{
+"seq" : "1",
+"applicant" : "홍길동",
+"name" : "챌린지2",
+"content" : "세부내용",
+}
+```
 * Response
 ```JSON
 SUCCESS { "code" : 200, "message" : "Success"}
