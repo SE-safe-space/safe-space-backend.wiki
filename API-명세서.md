@@ -1,4 +1,4 @@
-#  상담사
+#  회원
 ## 상담사 조회
 ``` kotlin
 GET /counselor
