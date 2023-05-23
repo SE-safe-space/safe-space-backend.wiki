@@ -242,3 +242,57 @@ SUCCESS { "code" : 200, "message" : "Success" }
 ```JSON
 FAIL { "code" : 500, "message" : "Fail" }
 ```
+
+## 코멘트 작성
+``` kotlin
+POST /board/worry/{board_seq}/comment
+```
+* Request
+```
+{
+"writer" : "홍길동",
+"content" : "댓글"
+}
+```
+* Response
+``` JSON
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 코멘트 조회
+``` kotlin
+GET /board/worry/{board_seq}/comment
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+[
+{
+"writer" : "홍길동",
+"content" : "댓글",
+"reg_date" : "2018-01-01"
+},
+{
+"writer" : "성츈향",
+"content" : "댓글",
+"reg_date" : "2018-01-01"
+}
+]
+}
+```
+```JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 코멘트 삭제
+``` kotlin
+DELETE /board/worry/{board_seq}/comment/{comment_seq}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
