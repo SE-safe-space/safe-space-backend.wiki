@@ -159,3 +159,86 @@ SUCCESS { "code" : 200, "message" : "Success"}
 ``` JSON
 FAIL { "code" : 500, "message" : "Fail" }
 ```
+
+#  고민글
+## 고민글 작성
+``` kotlin
+POST /board/worry
+```
+* Request
+```
+{
+"title" : "제목",
+"writer" : "강현수",
+"type" : "진로고민",
+"content" : "내용"
+}
+```
+* Response
+``` JSON
+SUCCESS { "code" : 200, "message" : "Success"}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 고민글 리스트
+``` kotlin
+GET /board/worry
+```
+* Response
+```
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+[
+{
+"seq" : 1,
+"title" : "제목",
+"writer" : "성츈향",
+"type" : "연애",
+"reply_count" : 0,
+"reg_date" : "2018-01-01"
+},
+{
+"seq" : 2,
+"title" : "제목",
+"writer" : "홍길동",
+"type" : "우울증",
+"reply_count" : 0,
+"reg_date" : "2018-01-01"
+}
+]
+}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 고민글 상세 조회
+``` kotlin
+GET /board/worry/{board_seq}
+```
+* Response
+```
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+{
+"seq" : 1,
+"title" : "제목",
+"writer" : "성츈향",
+"type" : "연애",
+"content" : "내용"
+"reply_count" : 0,
+"reg_date" : "2018-01-01"
+}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 고민글 삭제
+``` kotlin
+DELETE /board/worry/{board_seq}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+```JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
