@@ -207,7 +207,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 GET /board/worry
 ```
 * Response
-```
+``` JSON
 SUCCESS { "code" : 200, "message" : "Success" , "data" : 
 [
 {
