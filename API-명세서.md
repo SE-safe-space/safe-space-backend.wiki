@@ -107,7 +107,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ```
 ## 예약 상세 정보 조회
 ``` kotlin
-GET /reservation/{counselor_seq}
+GET /reservation/{counselor_seq}/{reservation_seq}
 ```
 * Response
 ```JSON
