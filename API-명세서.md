@@ -88,7 +88,38 @@ SUCCESS { "code" : 200, "message" : "Success" , "data" :
 "memberID" : "회원ID",
 "memberName" : "회원 이름",
 "profile" : "사진 정보",
+"time" : "시간 정보",
+"reg_date" : "2018-01-01"
+},
+{
+"seq" : 2,
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"profile" : "사진 정보",
+"time" : "시간 정보",
+"reg_date" : "2018-01-01"
+}
+]
+}
+```
+``` JSON
+FAIL { "code" : 500, "message" : "Fail" }
+```
+## 예약 상세 정보 조회
+``` kotlin
+GET /reservation/{counselor_seq}
+```
+* Response
+```JSON
+SUCCESS { "code" : 200, "message" : "Success" , "data" : 
+[
+{
+"seq" : 1,
+"memberID" : "회원ID",
+"memberName" : "회원 이름",
+"profile" : "사진 정보",
 "sex" : "남",
+"time" : "시간 정보",
 "CheckList" : "내용"
 "reg_date" : "2018-01-01"
 },
@@ -98,6 +129,7 @@ SUCCESS { "code" : 200, "message" : "Success" , "data" :
 "memberName" : "회원 이름",
 "profile" : "사진 정보",
 "sex" : "남",
+"time" : "시간 정보",
 "CheckList" : "내용"
 "reg_date" : "2018-01-01"
 }
@@ -116,12 +148,8 @@ POST /reservation/{counselor_seq}/{reservation_seq}
 {
 "seq" : 1,
 "memberID" : "회원ID",
-"memberName" : "회원 이름",
-"profile" : "사진 정보",
-"sex" : "남",
-"CheckList" : "내용"
+"approval" : "승인",
 "reg_date" : "2018-01-01"
-}
 }
 ```
 * Response
